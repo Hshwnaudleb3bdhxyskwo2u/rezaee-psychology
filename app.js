@@ -29,6 +29,12 @@
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
+  /* ---------------- اعتبارنامه‌ها: فهرست دوره‌ها در موبایل جمع‌وجور می‌شود ---------------- */
+  var credGroups = $$('details.cred-group');
+  if (credGroups.length && window.matchMedia && window.matchMedia('(max-width: 640px)').matches) {
+    credGroups.forEach(function (d) { d.open = false; });
+  }
+
   /* ---------------- منوی موبایل ---------------- */
   var navToggle = $('#navToggle');
   var mobileMenu = $('#mobileMenu');

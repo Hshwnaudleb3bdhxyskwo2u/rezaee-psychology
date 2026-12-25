@@ -828,7 +828,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 /* کارت پروانه */
 .license-card {
-  position: relative;
+  position: sticky;
+  top: calc(var(--header-h) + 20px);
   padding: 30px 28px;
   background:
     radial-gradient(280px 180px at 100% 0%, rgba(201, 162, 75, .20), transparent 70%),
@@ -1466,7 +1467,7 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
   .cards-grid { grid-template-columns: repeat(2, 1fr); }
   .areas-grid { grid-template-columns: repeat(2, 1fr); }
   .about-grid { grid-template-columns: 1fr; }
-  .license-card { max-width: 540px; margin-inline: auto; }
+  .license-card { position: relative; max-width: 540px; margin-inline: auto; }
   .booking-grid { grid-template-columns: 1fr; }
   .booking-card { order: 1; }
   .contact-card { position: static; order: 2; }

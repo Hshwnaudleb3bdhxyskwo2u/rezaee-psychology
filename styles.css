@@ -350,8 +350,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font-size: .82rem;
   font-weight: 700;
   color: var(--sage-900);
+  line-height: 1.75;
   margin-bottom: 20px;
+  text-align: start;
 }
+.kicker-text { display: inline; }
 .kicker .ico { color: var(--gold-800); width: 1.15em; height: 1.15em; }
 .kicker b { font-weight: 900; color: var(--gold-800); }
 
@@ -1295,7 +1298,8 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
   .about-grid { grid-template-columns: 1fr; }
   .license-card { max-width: 540px; margin-inline: auto; }
   .booking-grid { grid-template-columns: 1fr; }
-  .contact-card { position: static; }
+  .booking-card { order: 1; }
+  .contact-card { position: static; order: 2; }
   .contact-list { grid-template-columns: 1fr 1fr; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .feature-card { grid-template-columns: auto 1fr; }
@@ -1317,7 +1321,8 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
   .hero h1 .hl { white-space: normal; }
   .hero-cta { flex-direction: column; align-items: stretch; }
   .hero-cta .btn { width: 100%; }
-  .kicker { font-size: .74rem; padding: 7px 12px; }
+  .kicker { font-size: .74rem; padding: 7px 12px; border-radius: 20px; justify-content: center; }
+  .kicker-text { line-height: 1.85; }
   .float-chip { padding: 8px 11px; border-radius: 13px; }
   .float-chip strong { font-size: .92rem; }
   .float-chip span { font-size: .66rem; }

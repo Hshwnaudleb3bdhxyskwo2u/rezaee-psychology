@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hshwnaudleb3bdhxyskwo2u.github.io/rezaee-psychology/sitemap.xml

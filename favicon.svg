@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="علی رضائی — روان‌شناس کودک و نوجوان">
+  <rect width="64" height="64" rx="16" fill="#5F7A6A"/>
+  <path d="M32 11c11.5 7.5 18 16 18 26 0 8.5-7.5 16-18 16s-18-7.5-18-16c0-10 6.5-18.5 18-26z" fill="#FAF5EE"/>
+  <circle cx="32" cy="31" r="8.5" fill="#C9A24B"/>
+  <path d="M32 48c0-8.5 5-13.5 12.5-15.5C43.5 41.5 40.5 46.5 32 48z" fill="#C78D71"/>
+  <path d="M32 48c0-5.5-2.5-10-7-13" stroke="#5F7A6A" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+</svg>

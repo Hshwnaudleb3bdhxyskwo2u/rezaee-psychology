@@ -848,6 +848,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   color: var(--sage-900);
   letter-spacing: .01em;
 }
+.cred-group--ubc .cred-group-head strong { font-size: .88rem; }
+.cred-duo .cred-group-head strong { font-size: .88rem; }
 .cred-group-head .en {
   display: block;
   font-size: .7rem;
